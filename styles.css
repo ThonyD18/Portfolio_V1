@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #252525;
+    font-family: sans-serif;
+    color: #CFCFCF;
+}
+
+nav{
+    background-color: #545454;
+    padding: 10px 3rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+img{
+    margin: 0;
+    padding: 0;
+    width: 100px;
+    height: 70px;
+}
+.enlaces{
+    background-color: #7D7D7D;
+    border-radius: 50px;
+    display: flex;
+    overflow: hidden;
+}
+
+.skills, .experiencia, .proyectos, .wsp{
+    padding: 10px 20px;
+    transition-property: all;
+    transition-duration:  0.5s;
+}
+
+.skills:hover, .experiencia:hover, .proyectos:hover, .wsp:hover{
+    background-color: #252525;
+}
+
+a{
+    text-decoration: none;
+    color: #CFCFCF;
+}
+
+.wsp{
+    padding: 15px 20px;
+    color: #CFCFCF;
+    border: none;
+    border-radius: 50px;
+    background-color: #7D7D7D;
+}
+
+/*======================= MAIN ======================*/
+
+main{
+    margin: 10rem;
+    margin-top: 3rem;
+}
+
+.texto{
+    margin: 20px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.desarrollador{
+    font-size: larger;
+    margin: 1rem 0;    
+}
+
+.sub_desarrollador{
+margin-right: 3rem;
+}
+
+.chocotavo{
+    height: 20rem;
+    max-height: 21rem;
+    min-width: 20rem;
+    border-radius: 20px;
+}
+
+.cards{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.proyecto_tittle{
+    font-size: 2rem;
+}
+
+.proyect{
+    padding: 40px 0;
+}
+
+.card{
+    list-style: none;
+    width: 15vw;
+    min-height: 180px;
+    padding: 10px;
+    background-color: #545454;
+    border-radius: 5px;
+    box-shadow: 0 0 3px #515151;
+}
+
+.card h3{
+    margin-bottom: 12px;
+    color: #FFFFFF;    
+}
+
+.contenedor_skills{
+    display: flex;
+    justify-content: space-between;
+}
+
+.skill_card{
+    margin-top: 20px;
+    list-style: none;
+    width: 15vw;
+    height: 40vh;
+    padding: 10px;
+    background-color: #545454;
+    border-radius: 5px;
+    box-shadow: 0 0 3px #515151;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    justify-content: center;
+}
+
+.skill_icon svg{
+    width: 25px;
+    height: 25px;
+}
