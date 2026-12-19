@@ -17,7 +17,7 @@ body{
     margin: 3rem 6rem;
     border-radius: 2%;
     height: 100%;
-    
+    border: 1px solid #313032;
 }
 
 /*============================ NAV-BAR ==============================*/
